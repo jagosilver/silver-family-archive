@@ -16,6 +16,8 @@ tags:
 
 → Her memoir: **[A Topsham Childhood (1928–1946)](A-Topsham-Childhood)**
 
+→ Her art: **[Paintings by Anthea](Anthea-Silver/Paintings)**
+
 ---
 
 ## Pages, in date order
@@ -30,6 +32,7 @@ tags:
   - [The Second World War](Anthea-Silver/A-Topsham-Childhood#chapter-14-the-second-world-war) · [The war years and family life](Anthea-Silver/A-Topsham-Childhood#chapter-15-the-war-years-and-family-life) · [Gill](Anthea-Silver/A-Topsham-Childhood#chapter-16-gill)
 - **1951–1953** · [Letters from Bristol](Bristol-Letters): David's letters home, full of Anthea from 1951, their engagement, their wedding at Christmas 1952 and their first flat in Clifton.
 - **1995** · [A Trip on the River](Trip-on-the-River): her grandson's essay about sailing on the Exe at Topsham, the town she grew up in.
+- **2009** · [Paintings by Anthea](Anthea-Silver/Paintings): her paintings and drawings, from the photo book Jago made after her death.
 - **2009** · [Eulogy](Anthea-Silver/A-Topsham-Childhood#eulogy), written and delivered by Jago Silver.
 
 ## Elsewhere in the archive

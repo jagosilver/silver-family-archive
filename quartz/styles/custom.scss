@@ -18,3 +18,23 @@ figure.photo {
     text-align: center;
   }
 }
+
+// Small-image gallery grid (e.g. Anthea-Silver/Paintings): wrap images in <div class="gallery">
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin: 1rem 0 2rem;
+  figure.photo {
+    margin: 0;
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+    }
+  }
+  p {
+    margin: 0;
+  }
+}
