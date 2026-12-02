@@ -10,7 +10,7 @@ tags:
 
 ![The cover of “Paintings by Anthea”, using one of her paintings of a hillside of houses.](../images/Anthea-Paintings-Cover.jpg)
 
-[Anthea Silver](Anthea-Silver/) painted and drew all her life, and was always her own fiercest critic. After she died in July 2009, her grandson [Jago](Jago-Silver/) photographed her paintings and drawings and made them into an 80-page hardback photo book, *Paintings by Anthea*. He printed nineteen copies for the family that October.
+[Anthea Silver](Anthea-Silver/) painted and drew all her life, and was always her own fiercest critic. After she died in July 2009, her grandson [Jago](Jago-Silver/) photographed her paintings and drawings and made them into an 80-page hardback photo book, *Paintings by Anthea*. That October he printed nineteen copies, for the family and for the local painting group she met with.
 
 These are the book's pages, in the book's order. The book gives no titles or dates, so the captions only describe the pictures.
 
